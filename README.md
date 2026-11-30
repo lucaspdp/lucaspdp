@@ -13,3 +13,7 @@ Algumas ideias para se comunicarem comigo!
 <a href="https://github.com/lucaspdp">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucaspdp&custom_title=Most%20Used%20Languages&hide_title=false&border_radius=20&layout=compact&show_icons=true&theme=chartreuse-dark" alt="Lucas Language Stats" />
 </a>
+
+<a href="https://lucaspdp.github.io/zoeirometro/?u=lucaspdp">
+  <img src="./zoeirometro/zoeirometro-carteirinha.svg" alt="Meu laudo no Zoeirômetro" width="520" />
+</a>

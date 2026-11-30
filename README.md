@@ -3,6 +3,8 @@
 Desenvolvo de São José do Rio Preto, quase sempre em JavaScript: Node.js no back-end, React no front-end e interfaces mobile que dê gosto de usar.
 
 - **No que estou focado:** Node.js, React e UI para mobile. Dá trabalho, mas o resultado compensa.
+- **O que estou aprendendo:** Go e Rust. Ainda apanho dos dois, mas cada vez menos.
+- **IA nos projetos:** uso sem cerimônia. Para mim ela virou um parça de trabalho, daqueles que não tem mais como sair do meu lado.
 - **Pode me perguntar sobre:** Socket.IO. É o que mais gosto de usar nos meus projetos, então é bem provável que eu consiga ajudar.
 - **Onde aceito ajuda:** machine learning. Ainda estou aprendendo, e as máquinas já devem saber mais do que eu.
 - **Como puxar conversa:** comece com "OI MEU CHAPA!" e já ganhou meu coração.

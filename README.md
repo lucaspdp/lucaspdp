@@ -1,19 +1,26 @@
-### Oi Galera 👋
+# Oi, eu sou Lucas
 
-Algumas ideias para se comunicarem comigo!
+Desenvolvo de São José do Rio Preto, quase sempre em JavaScript: Node.js no back-end, React no front-end e interfaces mobile que dê gosto de usar.
 
-- 🌱 Atualmente estou me especializando mais em Nodejs, ReactJS, e em como desevolver uma UI Intuitiva no mobile. Tudo isso é realmente muito difícil 🥵, mas o resultado é muito satisfatório...
-- 🤔 Procuro qualquer ajuda nas partes de machine learning, capaz das máquinas já saberem mais que eu...
-- 💬 Me pergunte sobre Socketio, é o que eu mais gosto de usar em meus projetos, provavelmente saberei te ajudar com esse assunto!
-- 📫 Quer iniciar uma conversa comigo? Chegue me comprimentando com "OI MEU CHAPA!", se você chegar assim, já ganhou meu coração!
-- ⚡ Fato engraçado sobre mim: Toda vez que eu termino um projeto, tenho a mania de comemorar, as vezes me levo para jantar fora, isso é muito prazeroso!
+- **No que estou focado:** Node.js, React e UI para mobile. Dá trabalho, mas o resultado compensa.
+- **Pode me perguntar sobre:** Socket.IO. É o que mais gosto de usar nos meus projetos, então é bem provável que eu consiga ajudar.
+- **Onde aceito ajuda:** machine learning. Ainda estou aprendendo, e as máquinas já devem saber mais do que eu.
+- **Como puxar conversa:** comece com "OI MEU CHAPA!" e já ganhou meu coração.
 
-### Vamos iniciar um projeto juntos? 😁😊
+## Projeto em destaque
 
-<a href="https://github.com/lucaspdp">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucaspdp&custom_title=Most%20Used%20Languages&hide_title=false&border_radius=20&layout=compact&show_icons=true&theme=chartreuse-dark" alt="Lucas Language Stats" />
-</a>
+**[Zoeirômetro](https://lucaspdp.github.io/zoeirometro/)** é um analisador de perfil do GitHub com senso de humor. Ele dá uma nota de 0 a 100, zoa o que encontra e diz o que melhorar, em português, inglês e espanhol. O código está em [lucaspdp/zoeirometro](https://github.com/lucaspdp/zoeirometro).
+
+Este é o meu próprio laudo, atualizado toda semana:
 
 <a href="https://lucaspdp.github.io/zoeirometro/?u=lucaspdp">
   <img src="./zoeirometro/zoeirometro-carteirinha.svg" alt="Meu laudo no Zoeirômetro" width="520" />
 </a>
+
+## Linguagens que mais uso
+
+<a href="https://github.com/lucaspdp?tab=repositories">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucaspdp&hide_title=true&border_radius=20&layout=compact&theme=chartreuse-dark" alt="Linguagens mais usadas por Lucas" />
+</a>
+
+Vamos fazer um projeto juntos? É só chamar.

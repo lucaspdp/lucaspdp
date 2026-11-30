@@ -1,0 +1,22 @@
+name: Zoeirômetro
+
+on:
+  schedule:
+    - cron: '0 6 * * 1' # toda segunda, 06:00 UTC
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/zoeirometro.yml
+
+permissions:
+  contents: write
+
+jobs:
+  widgets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: lucaspdp/zoeirometro@main
+        with:
+          lang: pt
+          output-dir: zoeirometro

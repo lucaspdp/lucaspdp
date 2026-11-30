@@ -20,3 +20,11 @@ jobs:
         with:
           lang: pt
           output-dir: zoeirometro
+      - uses: lucaspdp/zoeirometro@main
+        with:
+          lang: en
+          output-dir: zoeirometro/en
+      - uses: lucaspdp/zoeirometro@main
+        with:
+          lang: es
+          output-dir: zoeirometro/es

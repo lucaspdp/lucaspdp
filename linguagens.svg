@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="96" viewBox="0 0 520 96" role="img" aria-label="JavaScript, C#, Go, Rust, Python">
+  <rect width="520" height="96" rx="20" fill="#0a0d38"/>
+
+  <!-- barra única: uma fatia por linguagem, sem porcentagem inventada -->
+  <clipPath id="barra"><rect x="28" y="26" width="464" height="10" rx="5"/></clipPath>
+  <g clip-path="url(#barra)">
+    <rect x="28" y="26" width="168" height="10" fill="#f1e05a"/>
+    <rect x="196" y="26" width="74" height="10" fill="#178600"/>
+    <rect x="270" y="26" width="74" height="10" fill="#00add8"/>
+    <rect x="344" y="26" width="74" height="10" fill="#dea584"/>
+    <rect x="418" y="26" width="74" height="10" fill="#3572a5"/>
+  </g>
+
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e8ebff">
+    <circle cx="34" cy="65" r="6" fill="#f1e05a"/>
+    <text x="48" y="70">JavaScript</text>
+    <circle cx="154" cy="65" r="6" fill="#178600"/>
+    <text x="168" y="70">C#</text>
+    <circle cx="224" cy="65" r="6" fill="#00add8"/>
+    <text x="238" y="70">Go</text>
+    <circle cx="294" cy="65" r="6" fill="#dea584"/>
+    <text x="308" y="70">Rust</text>
+    <circle cx="374" cy="65" r="6" fill="#3572a5"/>
+    <text x="388" y="70">Python</text>
+  </g>
+</svg>

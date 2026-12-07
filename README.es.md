@@ -11,6 +11,14 @@ Programo desde São José do Rio Preto, Brasil, casi siempre en JavaScript: Node
 - **Dónde acepto ayuda:** machine learning. Todavía estoy aprendiendo, y las máquinas ya deben saber más que yo.
 - **Cómo iniciar una conversación:** empieza con "OI MEU CHAPA!" (algo como "¡hola, compa!" en portugués) y ya te ganaste mi corazón.
 
+## Portafolio
+
+Qué hago, con qué y dónde encontrarme, todo en **[lucaspdp.github.io](https://lucaspdp.github.io/es/)**. El fondo de arriba es un campo de puntos en three.js: haz clic y la página responde.
+
+<a href="https://lucaspdp.github.io/es/">
+  <img src="https://raw.githubusercontent.com/lucaspdp/lucaspdp.github.io/main/docs/hero.webp" alt="Parte superior de mi portafolio" width="520" />
+</a>
+
 ## Proyecto destacado
 
 **[Zoeirômetro](https://lucaspdp.github.io/zoeirometro/es/)** es un analizador de perfil de GitHub con sentido del humor. Pone una nota de 0 a 100, se burla de lo que encuentra y dice qué mejorar, en portugués, inglés y español. El código está en [lucaspdp/zoeirometro](https://github.com/lucaspdp/zoeirometro).
@@ -24,7 +32,7 @@ Este es mi propio dictamen, actualizado cada semana:
 ## Lenguajes que más uso
 
 <a href="https://github.com/lucaspdp?tab=repositories">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucaspdp&hide_title=true&border_radius=20&layout=compact&theme=chartreuse-dark" alt="Lenguajes más usados por Lucas" />
+  <img src="./linguagens.svg" alt="JavaScript, C#, Go, Rust y Python" width="520" />
 </a>
 
 ¿Hacemos un proyecto juntos? Solo escríbeme.
